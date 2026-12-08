@@ -13,4 +13,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Lalit97614/leetcode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+## Math
+|  |
+| ------- |
+| [2544-alternating-digit-sum](https://github.com/Lalit97614/leetcode-/tree/master/2544-alternating-digit-sum) |
 <!---LeetCode Topics End-->
