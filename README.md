@@ -17,6 +17,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [1716-calculate-money-in-leetcode-bank](https://github.com/Lalit97614/leetcode-/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [2544-alternating-digit-sum](https://github.com/Lalit97614/leetcode-/tree/master/2544-alternating-digit-sum) |
 ## Array
 |  |
