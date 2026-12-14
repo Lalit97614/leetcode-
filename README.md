@@ -16,6 +16,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Lalit97614/leetcode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
+| [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Lalit97614/leetcode-/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 ## Math
 |  |
 | ------- |
@@ -27,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0848-shifting-letters](https://github.com/Lalit97614/leetcode-/tree/master/0848-shifting-letters) |
 | [2295-replace-elements-in-an-array](https://github.com/Lalit97614/leetcode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Lalit97614/leetcode-/tree/master/2301-match-substring-after-replacement) |
+| [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Lalit97614/leetcode-/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 ## Hash Table
 |  |
 | ------- |
@@ -44,4 +46,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/Lalit97614/leetcode-/tree/master/0848-shifting-letters) |
+## Sorting
+|  |
+| ------- |
+| [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Lalit97614/leetcode-/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 <!---LeetCode Topics End-->
