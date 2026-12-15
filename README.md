@@ -59,4 +59,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Lalit97614/leetcode-/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Lalit97614/leetcode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
+## Tree
+|  |
+| ------- |
+| [0814-binary-tree-pruning](https://github.com/Lalit97614/leetcode-/tree/master/0814-binary-tree-pruning) |
+## Depth-First Search
+|  |
+| ------- |
+| [0814-binary-tree-pruning](https://github.com/Lalit97614/leetcode-/tree/master/0814-binary-tree-pruning) |
+## Binary Tree
+|  |
+| ------- |
+| [0814-binary-tree-pruning](https://github.com/Lalit97614/leetcode-/tree/master/0814-binary-tree-pruning) |
 <!---LeetCode Topics End-->
