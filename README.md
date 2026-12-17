@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/Lalit97614/leetcode-/tree/master/0848-shifting-letters) |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/Lalit97614/leetcode-/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [1844-replace-all-digits-with-characters](https://github.com/Lalit97614/leetcode-/tree/master/1844-replace-all-digits-with-characters) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Lalit97614/leetcode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2301-match-substring-after-replacement](https://github.com/Lalit97614/leetcode-/tree/master/2301-match-substring-after-replacement) |
@@ -12,6 +13,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Lalit97614/leetcode-/tree/master/1277-count-square-submatrices-with-all-ones) |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/Lalit97614/leetcode-/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Lalit97614/leetcode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Lalit97614/leetcode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 ## Greedy
@@ -36,6 +38,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/Lalit97614/leetcode-/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Lalit97614/leetcode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Lalit97614/leetcode-/tree/master/2301-match-substring-after-replacement) |
 ## String Matching
@@ -50,6 +53,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0848-shifting-letters](https://github.com/Lalit97614/leetcode-/tree/master/0848-shifting-letters) |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/Lalit97614/leetcode-/tree/master/1525-number-of-good-ways-to-split-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -71,4 +75,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0814-binary-tree-pruning](https://github.com/Lalit97614/leetcode-/tree/master/0814-binary-tree-pruning) |
+## Bit Manipulation
+|  |
+| ------- |
+| [1525-number-of-good-ways-to-split-a-string](https://github.com/Lalit97614/leetcode-/tree/master/1525-number-of-good-ways-to-split-a-string) |
 <!---LeetCode Topics End-->
