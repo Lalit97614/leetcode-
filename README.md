@@ -23,12 +23,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/Lalit97614/leetcode-/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Lalit97614/leetcode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Lalit97614/leetcode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/Lalit97614/leetcode-/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
 ## Greedy
 |  |
 | ------- |
 | [1529-minimum-suffix-flips](https://github.com/Lalit97614/leetcode-/tree/master/1529-minimum-suffix-flips) |
 | [2086-minimum-number-of-food-buckets-to-feed-the-hamsters](https://github.com/Lalit97614/leetcode-/tree/master/2086-minimum-number-of-food-buckets-to-feed-the-hamsters) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Lalit97614/leetcode-/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
+| [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/Lalit97614/leetcode-/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
 ## Math
 |  |
 | ------- |
@@ -47,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2295-replace-elements-in-an-array](https://github.com/Lalit97614/leetcode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Lalit97614/leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Lalit97614/leetcode-/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
+| [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/Lalit97614/leetcode-/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Lalit97614/leetcode-/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Hash Table
 |  |
