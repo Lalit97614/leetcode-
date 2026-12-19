@@ -5,6 +5,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Lalit97614/leetcode-/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0038-count-and-say](https://github.com/Lalit97614/leetcode-/tree/master/0038-count-and-say) |
 | [0443-string-compression](https://github.com/Lalit97614/leetcode-/tree/master/0443-string-compression) |
 | [0848-shifting-letters](https://github.com/Lalit97614/leetcode-/tree/master/0848-shifting-letters) |
 | [1023-camelcase-matching](https://github.com/Lalit97614/leetcode-/tree/master/1023-camelcase-matching) |
