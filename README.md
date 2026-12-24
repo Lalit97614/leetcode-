@@ -7,6 +7,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Lalit97614/leetcode-/tree/master/0017-letter-combinations-of-a-phone-number) |
 | [0038-count-and-say](https://github.com/Lalit97614/leetcode-/tree/master/0038-count-and-say) |
 | [0443-string-compression](https://github.com/Lalit97614/leetcode-/tree/master/0443-string-compression) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/Lalit97614/leetcode-/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0848-shifting-letters](https://github.com/Lalit97614/leetcode-/tree/master/0848-shifting-letters) |
 | [1023-camelcase-matching](https://github.com/Lalit97614/leetcode-/tree/master/1023-camelcase-matching) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/Lalit97614/leetcode-/tree/master/1525-number-of-good-ways-to-split-a-string) |
@@ -21,6 +22,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/Lalit97614/leetcode-/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [0907-sum-of-subarray-minimums](https://github.com/Lalit97614/leetcode-/tree/master/0907-sum-of-subarray-minimums) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Lalit97614/leetcode-/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/Lalit97614/leetcode-/tree/master/1525-number-of-good-ways-to-split-a-string) |
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0017-letter-combinations-of-a-phone-number](https://github.com/Lalit97614/leetcode-/tree/master/0017-letter-combinations-of-a-phone-number) |
+| [0828-count-unique-characters-of-all-substrings-of-a-given-string](https://github.com/Lalit97614/leetcode-/tree/master/0828-count-unique-characters-of-all-substrings-of-a-given-string) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/Lalit97614/leetcode-/tree/master/1525-number-of-good-ways-to-split-a-string) |
 | [2262-total-appeal-of-a-string](https://github.com/Lalit97614/leetcode-/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/Lalit97614/leetcode-/tree/master/2295-replace-elements-in-an-array) |
