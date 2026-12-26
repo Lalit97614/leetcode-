@@ -64,6 +64,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Lalit97614/leetcode-/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [3107-minimum-operations-to-make-median-of-array-equal-to-k](https://github.com/Lalit97614/leetcode-/tree/master/3107-minimum-operations-to-make-median-of-array-equal-to-k) |
 | [3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii](https://github.com/Lalit97614/leetcode-/tree/master/3192-minimum-operations-to-make-binary-array-elements-equal-to-one-ii) |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/Lalit97614/leetcode-/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3842-toggle-light-bulbs](https://github.com/Lalit97614/leetcode-/tree/master/3842-toggle-light-bulbs) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Lalit97614/leetcode-/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Hash Table
@@ -105,6 +106,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Lalit97614/leetcode-/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1631-path-with-minimum-effort](https://github.com/Lalit97614/leetcode-/tree/master/1631-path-with-minimum-effort) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Lalit97614/leetcode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/Lalit97614/leetcode-/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 ## Tree
 |  |
 | ------- |
@@ -175,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/Lalit97614/leetcode-/tree/master/0023-merge-k-sorted-lists) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Lalit97614/leetcode-/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/Lalit97614/leetcode-/tree/master/1631-path-with-minimum-effort) |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/Lalit97614/leetcode-/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
@@ -203,8 +206,10 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Lalit97614/leetcode-/tree/master/0787-cheapest-flights-within-k-stops) |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/Lalit97614/leetcode-/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 ## Shortest Path
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Lalit97614/leetcode-/tree/master/0787-cheapest-flights-within-k-stops) |
+| [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/Lalit97614/leetcode-/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 <!---LeetCode Topics End-->
