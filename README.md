@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2301-match-substring-after-replacement](https://github.com/Lalit97614/leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Lalit97614/leetcode-/tree/master/2452-words-within-two-edits-of-dictionary) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/Lalit97614/leetcode-/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
+| [3894-traffic-signal-color](https://github.com/Lalit97614/leetcode-/tree/master/3894-traffic-signal-color) |
 ## Dynamic Programming
 |  |
 | ------- |
@@ -46,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [1716-calculate-money-in-leetcode-bank](https://github.com/Lalit97614/leetcode-/tree/master/1716-calculate-money-in-leetcode-bank) |
 | [2544-alternating-digit-sum](https://github.com/Lalit97614/leetcode-/tree/master/2544-alternating-digit-sum) |
+| [3894-traffic-signal-color](https://github.com/Lalit97614/leetcode-/tree/master/3894-traffic-signal-color) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Lalit97614/leetcode-/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Array
 |  |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [2295-replace-elements-in-an-array](https://github.com/Lalit97614/leetcode-/tree/master/2295-replace-elements-in-an-array) |
 | [3842-toggle-light-bulbs](https://github.com/Lalit97614/leetcode-/tree/master/3842-toggle-light-bulbs) |
+| [3894-traffic-signal-color](https://github.com/Lalit97614/leetcode-/tree/master/3894-traffic-signal-color) |
 ## Prefix Sum
 |  |
 | ------- |
