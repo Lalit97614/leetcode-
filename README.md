@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/Lalit97614/leetcode-/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 | [3842-toggle-light-bulbs](https://github.com/Lalit97614/leetcode-/tree/master/3842-toggle-light-bulbs) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Lalit97614/leetcode-/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Lalit97614/leetcode-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Hash Table
 |  |
 | ------- |
@@ -100,6 +101,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0848-shifting-letters](https://github.com/Lalit97614/leetcode-/tree/master/0848-shifting-letters) |
 | [1525-number-of-good-ways-to-split-a-string](https://github.com/Lalit97614/leetcode-/tree/master/1525-number-of-good-ways-to-split-a-string) |
+| [3964-minimum-lights-to-illuminate-a-road](https://github.com/Lalit97614/leetcode-/tree/master/3964-minimum-lights-to-illuminate-a-road) |
 ## Sorting
 |  |
 | ------- |
