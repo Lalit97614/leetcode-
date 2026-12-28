@@ -34,6 +34,9 @@ class Solution {
         if(row==n-1&&col==m-1){
             return step;
         }
+        if(obs>cost[row][col]){
+            continue;
+        }
         for(int i =0;i<4;i++){
             int newRow = row+rowArray[i];
             int newCol = col+colArray[i];
