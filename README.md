@@ -63,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Lalit97614/leetcode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2104-sum-of-subarray-ranges](https://github.com/Lalit97614/leetcode-/tree/master/2104-sum-of-subarray-ranges) |
 | [2255-count-prefixes-of-a-given-string](https://github.com/Lalit97614/leetcode-/tree/master/2255-count-prefixes-of-a-given-string) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/Lalit97614/leetcode-/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [2295-replace-elements-in-an-array](https://github.com/Lalit97614/leetcode-/tree/master/2295-replace-elements-in-an-array) |
 | [2301-match-substring-after-replacement](https://github.com/Lalit97614/leetcode-/tree/master/2301-match-substring-after-replacement) |
 | [2452-words-within-two-edits-of-dictionary](https://github.com/Lalit97614/leetcode-/tree/master/2452-words-within-two-edits-of-dictionary) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Lalit97614/leetcode-/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1631-path-with-minimum-effort](https://github.com/Lalit97614/leetcode-/tree/master/1631-path-with-minimum-effort) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Lalit97614/leetcode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/Lalit97614/leetcode-/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/Lalit97614/leetcode-/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 ## Tree
 |  |
@@ -172,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Lalit97614/leetcode-/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/Lalit97614/leetcode-/tree/master/1631-path-with-minimum-effort) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/Lalit97614/leetcode-/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 ## Union-Find
 |  |
 | ------- |
@@ -182,12 +185,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0023-merge-k-sorted-lists](https://github.com/Lalit97614/leetcode-/tree/master/0023-merge-k-sorted-lists) |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Lalit97614/leetcode-/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1631-path-with-minimum-effort](https://github.com/Lalit97614/leetcode-/tree/master/1631-path-with-minimum-effort) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/Lalit97614/leetcode-/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/Lalit97614/leetcode-/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 ## Dijkstra's Algorithm
 |  |
 | ------- |
 | [1631-path-with-minimum-effort](https://github.com/Lalit97614/leetcode-/tree/master/1631-path-with-minimum-effort) |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/Lalit97614/leetcode-/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/Lalit97614/leetcode-/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 ## Counting
 |  |
 | ------- |
@@ -213,10 +218,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Lalit97614/leetcode-/tree/master/0787-cheapest-flights-within-k-stops) |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/Lalit97614/leetcode-/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/Lalit97614/leetcode-/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/Lalit97614/leetcode-/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
 ## Shortest Path
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Lalit97614/leetcode-/tree/master/0787-cheapest-flights-within-k-stops) |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/Lalit97614/leetcode-/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 | [3342-find-minimum-time-to-reach-last-room-ii](https://github.com/Lalit97614/leetcode-/tree/master/3342-find-minimum-time-to-reach-last-room-ii) |
+## 0-1 BFS
+|  |
+| ------- |
+| [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/Lalit97614/leetcode-/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 <!---LeetCode Topics End-->
