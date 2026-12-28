@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0907-sum-of-subarray-minimums](https://github.com/Lalit97614/leetcode-/tree/master/0907-sum-of-subarray-minimums) |
 | [1023-camelcase-matching](https://github.com/Lalit97614/leetcode-/tree/master/1023-camelcase-matching) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Lalit97614/leetcode-/tree/master/1277-count-square-submatrices-with-all-ones) |
+| [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/Lalit97614/leetcode-/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1631-path-with-minimum-effort](https://github.com/Lalit97614/leetcode-/tree/master/1631-path-with-minimum-effort) |
 | [1928-minimum-cost-to-reach-destination-in-time](https://github.com/Lalit97614/leetcode-/tree/master/1928-minimum-cost-to-reach-destination-in-time) |
 | [1944-number-of-visible-people-in-a-queue](https://github.com/Lalit97614/leetcode-/tree/master/1944-number-of-visible-people-in-a-queue) |
@@ -110,6 +111,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/Lalit97614/leetcode-/tree/master/1277-count-square-submatrices-with-all-ones) |
+| [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/Lalit97614/leetcode-/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1631-path-with-minimum-effort](https://github.com/Lalit97614/leetcode-/tree/master/1631-path-with-minimum-effort) |
 | [2088-count-fertile-pyramids-in-a-land](https://github.com/Lalit97614/leetcode-/tree/master/2088-count-fertile-pyramids-in-a-land) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/Lalit97614/leetcode-/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
@@ -173,6 +175,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0787-cheapest-flights-within-k-stops](https://github.com/Lalit97614/leetcode-/tree/master/0787-cheapest-flights-within-k-stops) |
+| [1293-shortest-path-in-a-grid-with-obstacles-elimination](https://github.com/Lalit97614/leetcode-/tree/master/1293-shortest-path-in-a-grid-with-obstacles-elimination) |
 | [1631-path-with-minimum-effort](https://github.com/Lalit97614/leetcode-/tree/master/1631-path-with-minimum-effort) |
 | [2290-minimum-obstacle-removal-to-reach-corner](https://github.com/Lalit97614/leetcode-/tree/master/2290-minimum-obstacle-removal-to-reach-corner) |
 ## Union-Find
