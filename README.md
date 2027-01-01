@@ -163,6 +163,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Lalit97614/leetcode-/tree/master/0278-first-bad-version) |
 | [1631-path-with-minimum-effort](https://github.com/Lalit97614/leetcode-/tree/master/1631-path-with-minimum-effort) |
 | [3896-minimum-operations-to-transform-array-into-alternating-prime](https://github.com/Lalit97614/leetcode-/tree/master/3896-minimum-operations-to-transform-array-into-alternating-prime) |
 ## Number Theory
@@ -280,4 +281,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1584-min-cost-to-connect-all-points](https://github.com/Lalit97614/leetcode-/tree/master/1584-min-cost-to-connect-all-points) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Lalit97614/leetcode-/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
